@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a2a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  color: white;
+}
+
+.game-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+}
+
+/* Background Layer - Sky */
+.bg-layer {
+  background: linear-gradient(to bottom, #0a142a, #1a213a, #2a314a);
+  z-index: 1;
+}
+
+/* Midground Layer - Distant Elements */
+.mid-layer {
+  z-index: 2;
+}
+
+/* Foreground Layer - Close Elements */
+.foreground-layer {
+  z-index: 3;
+}
+
+/* Player Layer */
+.player-layer {
+  z-index: 4;
+}
+
+/* Placeholder Player */
+.player {
+  width: 40px;
+  height: 60px;
+  background: linear-gradient(45deg, #8B4513, #CD853F);
+  border-radius: 50% 50% 40% 40%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 20px rgba(139, 69, 19, 0.5);
+}
+
+.player::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  background: #FFD700;
+  border-radius: 50%;
+  box-shadow: 0 0 15px #FFD700;
+}
